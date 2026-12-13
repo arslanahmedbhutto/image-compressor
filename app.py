@@ -3,8 +3,6 @@ from rembg import remove
 from PIL import Image
 import io
 
-import utils.transport
-import utils.session
 st.title("Image Compressor")
 
 st.write("Upload an image and compress it to reduce file size.")
